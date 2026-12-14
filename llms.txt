@@ -1,0 +1,15 @@
+# AI Node Solar (ainodesolar.com)
+
+> AI Node Solar, from Lower Bills AI, helps homeowners see if their home qualifies to host an AI compute node: a computer with an NVIDIA RTX PRO 6000 Blackwell GPU that sells computing power to AI companies and shares part of the revenue with the homeowner. Nodes are usually installed with solar and a home battery to cover their power use.
+
+## Key facts
+- What it is: a home AI compute node (NVIDIA RTX PRO 6000 Blackwell GPU, 96 GB memory) that rents computing power to AI companies; the homeowner receives a share of the revenue.
+- First 100-home launch (September 2026, company-reported): average payout $777.40 per month, median $780, highest $800. Average household operating costs were about $300 per month, leaving about $477 per month on average after costs.
+- Payouts are not guaranteed. They depend on demand, how much the node is used, rental prices, fees and operating costs. Not every home qualifies.
+- Usually paired with solar and a battery through installers such as Powur, often on a prepaid lease.
+- Typical qualifiers: homeowner, electric bill averaging over $100 per month.
+- Service areas: Arizona, California, Texas, Illinois, Connecticut, Florida, North Carolina and other states.
+- Contact: (833) 342-3750, john@lowerbillsai.com, https://lowerbillsai.com
+
+## Pages
+- [Home: what an AI node is, who qualifies, payouts and FAQ](https://ainodesolar.com/)
