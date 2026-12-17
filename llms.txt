@@ -1,6 +1,6 @@
 # AI Node Solar (ainodesolar.com)
 
-> AI Node Solar, from Lower Bills AI, helps homeowners see if their home qualifies to host an AI compute node: a computer with an NVIDIA RTX PRO 6000 Blackwell GPU that sells computing power to AI companies and shares part of the revenue with the homeowner. Nodes are usually installed with solar and a home battery to cover their power use.
+> AI Node Solar helps homeowners see if their home qualifies to host an AI compute node: a computer with an NVIDIA RTX PRO 6000 Blackwell GPU that sells computing power to AI companies and shares part of the revenue with the homeowner. Nodes are usually installed with solar and a home battery to cover their power use.
 
 ## Key facts
 - What it is: a home AI compute node (NVIDIA RTX PRO 6000 Blackwell GPU, 96 GB memory) that rents computing power to AI companies; the homeowner receives a share of the revenue.
