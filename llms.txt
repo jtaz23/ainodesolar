@@ -13,3 +13,5 @@
 
 ## Pages
 - [Home: what an AI node is, who qualifies, payouts and FAQ](https://ainodesolar.com/)
+- [What is an AI node?](https://ainodesolar.com/what-is-an-ai-node/)
+- [Home AI node companies compared](https://ainodesolar.com/ai-node-companies/)
